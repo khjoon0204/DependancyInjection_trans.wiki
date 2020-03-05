@@ -1,0 +1,1 @@
+Spring Framework 는 어플리케이션 프레임워크이고 Java platform 의 역전제어 컨테이너 입니다. 프레임워크의 core는 어느 Java application 에서도 사용할 수 있습니다, Java EE platform 의 경우 웹어플리케이션을 만들기 위한 확장기능이 있습니다. 프레임 워크가 특정 프로그래밍 모델을 강요하지는 않지만 Java 커뮤니티에서 EJB (Enterprise JavaBeans) 모델의 추가 또는 대체로 널리 사용됩니다. 스프링 프레임 워크는 오픈 소스입니다.
