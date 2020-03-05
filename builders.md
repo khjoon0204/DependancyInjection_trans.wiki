@@ -1,0 +1,1 @@
+builder pattern 은 객체지향 프로그래밍에서 다양한 객체 생성문제를 유연하게 해결하기 위한 디자인된 패턴 입니다. Builder design pattern 은 복잡한 객체 생성 코드를 분리하는 것이 목적입니다. 이것은 Gang of Four design pattern 중 하나 입니다. 
