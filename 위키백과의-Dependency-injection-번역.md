@@ -17,7 +17,7 @@
 클래스는 더이상 객체가 필요할 때 그것을 생성할 책임을 가지지 않고, Abstract Factory 디자인 패턴과 같이 팩토리객체에 생성을 위임할 필요도 없습니다.
 
 ## Overview
-의존주입은 클라이언트의 의존성 생성을 행위로 부터 분리합니다. 이것은 프로그램이 loosely coupled 될 수 있고, dependency inversion 과 single responsibility principles 를 따를 수 있게 됩니다. service locator pattern 과는 완전히 반대로 클라이언트가 시스템이 어떤 의존성을 찾는지 알게 됩니다.
+의존주입은 클라이언트의 의존성 생성을 행위로 부터 분리합니다. 이것은 프로그램이 [loosely](loosely "computing and systems design 에서 loosely coupled 시스템은 그것의 컴포넌트들이 갖고 있거나 사용하는, 다른 분리된 컴포넌트 정의에 대한 지식이 없거나 거의 없는 시스템 입니다. 클래스결합, 인터페이스결합, 데이터결합 그리고 서비스결합들을 포함합니다. 느슨한 결합은 강한 결합의 반대입니다. ") [coupled](coupled "소프트웨어공학에서 coupling 은 소프트웨어모듈관 상호의존 정도 입니다; 두개의 루틴 또는 모듈이 얼마나 가깝게 연결되었는지; 모듈간 관계들이 얼마나 강한지. ") 될 수 있고, [dependency inversion](dependencyInversion "객체지향 디자인에서, dependency inversion principle 은 소프트웨어 모듈들간 분리의 한 형태입니다. 이 이론에 따르면, 의존관계가 high-level로 부터 반대로 되어, 정책설정 모듈은 low-level로 가고 모듈간 의존도 반대로 됩니다, 그래서 구체적인 상세를 구현하는 low-level 모듈과는 상관없이 high-level 모듈을 랜더링합니다. ") 과 [single responsibility principles](singleResponsibilityPrinciples "single responsibility principle 은 컴퓨터 프로그래밍 원리로 모든 모듈 또는 클래스는 소프트웨어가 필요한 하나의 기능 이상을 가져야 합니다, 그리고 클래스, 모듈 또는 펑션으로 모두 캡슐화 되어야 합니다. 모든 서비스는 그 위에 있어야 합니다. Robert C.Martin 은 표현하기를, '클래스는 오직 한가지 이유로만 바뀔 수 있다', 그 '이유'가 불명확해서 최근에는 다음과 같이 얘기한다. '이 원리는 사람에 관한것이다.(Actor)' ") 를 따를 수 있게 됩니다. service locator pattern 과는 완전히 반대로 클라이언트가 시스템이 어떤 의존성을 찾는지 알게 됩니다.
 
 기초적인 단위의 주입은 새로운 것이거나 특정한 메카니즘이 아닙니다. parameter passing 방식으로 모두 똑같이 작동합니다. 주입에서 paramter passing 은 클라이언트가 세부단계까지 관여할 필요가 없음을 말합니다.
 
