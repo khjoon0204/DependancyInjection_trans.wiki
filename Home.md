@@ -364,7 +364,31 @@ public class ExampleService {
 
 Assembly comparison
 여러가지 injector 구현들(factories, service locators, and dependency injection containers) 의존성 주입에 관한한 크게 다르지 않습니다. 차이점은 어디서 그것들이 사용되는지 입니다. factory 나 service locator 를 클라이언트로부터 떼내어 메인에서 호출하면 메인이 의존주입 컨테이너가 됩니다. 인젝터에 대한 모든 지식을 옮김으로써 외부 세계에 대한 지식이없는 깨끗한 클라이언트가 남게됩니다. 그러나 다른 객체들을 이용하는 어떤 객체도 클라이언트가 될 수 있습니다. 메인을 포함하는 객체도 예외는 아닙니다. 이 메인 객체는 의존성주입을 이용하지 않습니다. 그것은 사실 service locator pattern 을 이용하는 것입니다. 이것은 어쩔 수 없는 것으로 service 구현에 대한 선택이 어딘가에는 있어야하기 때문입니다.
+의존성을 설정하는 설정파일이 따로 있다는 것이 사실입니다. 좋은 디자인은 한 예로, service locator 가 코드베이스 전체에 퍼져있지 않게 합니다. 어플리케이션당 하나로 제한합니다. 이것은 나머지 코드를 의존성주입에 사용하는것으로부터 자유롭게 하고 클라이언트를 깨끗하게 만듭니다.
 
+Dependency Injection Pattern
+지금까지의 예들은 문자열을 생성하는 단순한 것이었습니다. 하지만 의존성주입패턴은 메세지를 통한 객체들간에 소통이 이루어지는 객체그래프를 생성하는데에 보다 효과적입니다. 메인에서의 객체 생성은 프로그램이 살아있는 동안은 유지될 것입니다. 일반의패턴은 그래프객체들을 생성하고 제어하는 객체를 호출하는 것입니다. 정적코드에서 메인이 시작 포인트 인것처럼, 객체들을 제어하는 객체에 대한 메소드를 호출하는 것이 정적이지 않은 코드를 가진 어플리케이션들의 시작 포인트 입니다.
+~~~
+public static void main(String[] args) throws IOException {
+
+    // Construction code. 
+    Greeter greeter = new Greeter(System.out); // 객체들을 연결하기 때문에 코드가 여러줄일 수 있다.
+    
+    // Behavior code.
+    greeter.greet(); // 이것이 객체그래프에서 객체의 메소드를 호출하는 것입니다.
+}
+
+class Greeter {
+    public void greet() {
+        this.out.println("Hello world!");
+    }
+    // 생성자
+    public Greeter(PrintStream out) {
+        this.out = out;
+    }
+    private PrintStream out;
+}
+~~~
 
 
 
