@@ -1,0 +1,1 @@
+객체지향 디자인에서, dependency inversion principle 은 소프트웨어 모듈들간 분리의 한 형태입니다. 이 이론에 따르면, 의존관계가 high-level로 부터 반대로 되어, 정책설정 모듈은 low-level로 가고 모듈간 의존도 반대로 됩니다, 그래서 구체적인 상세를 구현하는 low-level 모듈과는 상관없이 high-level 모듈을 랜더링합니다.  
