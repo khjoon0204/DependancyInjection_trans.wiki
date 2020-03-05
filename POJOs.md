@@ -1,0 +1,1 @@
+소프트웨어공학에서, plain old Java object(POJO)는 보통의 자바객체 이다, 특별히 어떤 제한이 없고 어떠한 class path가 필요하지 않은. 이 용어는 2000 년 9 월 Martin Fowler, Rebecca Parsons 및 Josh MacKenzie에 의해 만들어졌습니다: '왜 사람들은 그들의 시스템에서 일반적으로 사용하는 객체들에 반대하는지 궁금했고 심플한 객체에 멋진 이름이 결여됐다고 결론지었습니다, 그래서 이름을 붙였고, 잘 지은 것 같습니다.'
