@@ -1,0 +1,1 @@
+Convention over configuration 은 프레임웍스를 이용한 소프트웨어 디자인 페러다임 입니다, 프레임워크가 기능하도록하고 개발자가 결정하는 수를 줄이려는. 개념은 David Heinemeier Hansson 이 Ruby on Rails 웹프레임워크의 철학을 설명하기 위해 소개됐지만 'sensible defaults' 같은 초기 아이디어와 유저 인터페이스 디자인에서의 principle of least astonishment 와 관련이 있습니다.  
