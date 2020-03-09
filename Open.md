@@ -1,4 +1,4 @@
-Open/ClosedPrinciple "객체지향프로그래밍에서 open/closed principle 은 '소프트웨어 엔티티(classes, modules, functions, etc.)는 extension에는 열려있어야 하고 modification에는 닫혀있어야한다'고 말한다; 즉, 엔티티는 소스코드를 바꾸지 않고 확장할 수 있어야 한다. open/closed principle 이름은 두가지 방법으로 써왔다. 두 방법 다 generalizations(상속 또는 delegate 함수들)을 사용해 딜레마를 해결한다, 하지만 목적, 기술, 결과는 다르다. Open-closed원리는 객체지향설계에서 다섯가지 SOLID 원리들 중 하나이다. 
+객체지향프로그래밍에서 open/closed principle 은 "소프트웨어 엔티티(classes, modules, functions, etc.)는 extension에는 열려있어야 하고 modification에는 닫혀있어야한다"고 말한다; 즉, 엔티티는 소스코드를 바꾸지 않고 확장할 수 있어야 한다. open/closed principle 이름은 두가지 방법으로 써왔다. 두 방법 다 generalizations(상속 또는 delegate 함수들)을 사용해 딜레마를 해결한다, 하지만 목적, 기술, 결과는 다르다. Open-closed원리는 객체지향설계에서 다섯가지 SOLID 원리들 중 하나이다. 
 
 ### Meyer's open/closed principle 
 Bertrand Meyer 는 그의 1988년 책 Object Oriented Software Construction 에서 open/closed principle 이라는 단어를 처음 쓴 것으로 유명합니다. 
