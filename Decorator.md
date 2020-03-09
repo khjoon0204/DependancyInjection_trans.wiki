@@ -1,0 +1,1 @@
+객체지향 프로그래밍에서, decorator pattern 은 개별객체에 추가할 수 있는 행위에 대한 design pattern 입니다, 개별객체는 동적으로 같은 클래스의 객체들에게 영향을 주지않는 객체입니다. decorator 패턴은 종종 Single Responsibility Principle 을 준수하는데 유용합니다, 그럼으로써 기능적으로 클래스들을 구분된 공간으로 분리합니다. decorator 패턴은 구조적으로 chain of responsibility pattern 과 거의 비슷합니다, 차이점은 클래스 중 하나가 요청을 처리하는 반면 decorator 는 모든 클래스가 요청을 처리합니다
