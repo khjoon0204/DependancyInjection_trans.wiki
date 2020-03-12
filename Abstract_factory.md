@@ -55,11 +55,10 @@ public class AbstractFactoryExample {
       // 단지 테스트용 코드 입니다, Abstract Factory pattern 과는 상관없습니다.
       var randomAppearance = List.of("osx", "win").get(new Random().nextInt(2));
       
-      // get the button factory for an appearance
-      // 
+      // appearance 에 맞는 button factory를 가져온다
       var factory = factory(randomAppearance);
       
-      // use the factory to create the button
+      // 팩토리를 사용하여 버튼을 생성한다.
       var button = factory.createButton();
       button.paint();
     }
