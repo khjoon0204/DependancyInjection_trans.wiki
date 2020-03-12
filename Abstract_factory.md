@@ -1,5 +1,5 @@
 ## Java 예제
-Java 8 에서 소개된 메소드 참조 문법을 사용했다, Type::new 는 생성자 콜을 함수형 인터페이스로 정의된 함수로 바꾼다.
+Java 8 에서 소개된 메소드 참조 문법을 사용했다, Type::new 는 생성자 콜을 함수형 인터페이스 형식의 함수로 바꾼다.
 ~~~
 import java.util.List;
 import java.util.Random;
@@ -22,7 +22,7 @@ class OSXButton implements Button {
 }
 
 public class AbstractFactoryExample {
-    // 버튼을 생성을 추상화
+    // 버튼 생성을 추상화
     @FunctionalInterface
     interface GUIFactory {
         public Button createButton();
