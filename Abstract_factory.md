@@ -64,4 +64,4 @@ public class AbstractFactoryExample {
     }
 }
 ~~~
-또한 주의할점은, 함수형 인터페이스 GUIFactory 를 선언하는 대신에 미리정의된 함수형 인터페이스 java.util.function.Supplier<Button> 를 사용할 수도 있다.
+또한 함수형 인터페이스 GUIFactory 를 선언하는 대신에 미리정의된 함수형 인터페이스 java.util.function.Supplier<Button> 를 사용할 수도 있다.
